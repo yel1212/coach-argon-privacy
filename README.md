@@ -17,4 +17,4 @@ Coach Argon ("the Extension") is a post-game chess study and analysis tool for C
 We do not sell, rent, or transfer user data to third parties, advertising networks, or data brokers.
 
 ## 4. Contact
-For privacy questions or data deletion requests, contact: saturninoshop.ph@gmail.com
+For privacy questions or data deletion requests, contact: yel.flowing.01@gmail.com
